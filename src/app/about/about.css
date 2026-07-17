@@ -1,0 +1,39 @@
+body{
+            background:#f5f5f5;
+        }
+
+        .banner{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:30px 0;
+        }
+
+        .banner h1{
+            font-weight:bold;
+        }
+
+        .card-shadow{
+            box-shadow:0 2px 8px rgba(0,0,0,0.15);
+        }
+        /* ul{
+            cursor: pointer;
+        } */
+        .section-title{
+            color:#0d6efd;
+            font-weight:bold;
+        }
+
+        .goal-card{
+            text-align:center;
+            cursor: pointer;
+            padding:20px;
+            background:white;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            border-radius:5px;
+        }
+
+        .goal-icon{
+            font-size:28px;
+            margin-bottom:10px;
+        }

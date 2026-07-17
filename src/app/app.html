@@ -1,0 +1,40 @@
+
+<!-- <h1>{{title()}}</h1>
+<p>
+  Fullname: <b>{{ studentname }}</b><br>
+  StudentID: <b>{{ studentid }}</b><br>
+  Subject: <b>{{ subject }}</b><br>
+  DOB: <b>{{ dob | date:'dd/MM/yyyy' }}</b>
+</p>
+
+<div class="C">
+-----------------------------------------------------------
+  <h2>Product Information</h2>
+-----------------------------------------------------------
+  <b>Product ID:</b> {{ productID }} <br>
+  <b>Product Name:</b> {{ productName }} <br>
+  <b>Quantity:</b> {{ quantity }} <br>
+  <b>Price:</b> {{ price | currency:'USD' }} <br>
+  <b>Amount:</b> {{ amount | currency:'USD' }} <br>
+  <b>Description:</b> {{ description }} <br>
+  <b>Created Date:</b> {{ createdDate | date:'dd/MM/yyyy' }} <br>
+  <b>CategoryName:</b> {{category}}
+</div> -->
+<h1>Students Information System</h1>
+
+<!-- <nav>
+   <a routerLink="/">Home Page</a>
+   <a routerLink="/about">About US</a>
+   <a routerLink="/contact">Contact Us</a>
+</nav> -->
+
+<nav>
+   <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home Page</a>
+   <a routerLink="/about"  routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}" >About US</a>
+   <a routerLink="/contact"  routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Contact</a>
+   <a routerLink="/product" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Product</a>
+</nav>
+<router-outlet />
+<!-- <app-product></app-product>
+<app-category></app-category>
+<app-customer></app-customer> -->

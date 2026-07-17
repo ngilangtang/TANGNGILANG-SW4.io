@@ -1,0 +1,73 @@
+
+<div class="container col-4">
+  <h1 class="text-center h2 text-primary">
+        WELCOME TO CONTACT US 
+   </h1>
+  <div class="row justify-content-center align-items-center">
+    <form (ngSubmit)="saveData()">
+    <div class="form-group">
+        <label for="fullname" >Fullname:</label>
+        <div class="input-group">
+          <span class="input-group-text">
+            <i class="bi bi-person-circle"></i>
+          </span>
+            <input type="text" class="form-control"  [(ngModel)]="contact.fullname"
+        placeholder="Enter your fullname" name="fullname" required="">
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="email">Email:</label>
+        <div class="input-group">
+          <span class="input-group-text">
+           <i class="bi bi-envelope-heart"></i>
+          </span>
+          <input type="email" class="form-control" [(ngModel)]="contact.email"
+        placeholder="abc123@gmail.com" name="email" required="">
+        </div>
+    </div>
+       <div class="form-group">
+        <label for="phone">Phone:</label>
+        <div class="input-group">
+          <span class="input-group-text">
+           <i class="bi bi-phone"></i>
+          </span>
+          <input type="number" class="form-control"  [(ngModel)]="contact.phone"
+        placeholder="Enter Your PhoneNumber" name="phone" required="input">
+        </div>
+      </div>
+         <div class="form-group">
+        <label for="message">Message:</label>
+        <textarea class="form-control" name="message" [(ngModel)]="contact.message"
+        placeholder="Write a Message..." ></textarea>
+      </div>
+    <div class="form-group mt-3">
+        <button class="btn btn-primary" >{{ editindex === -1 ? 'Sent to ':"Update Contact"}}<i class="bi bi-send " ></i></button>
+    </div>
+    </form>   
+  </div>  
+</div>
+<!-- Result -->
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let item of listcontact; let i=index">
+      <div class="card border-success shadow-sm">
+        <div class="card-body">
+          <h4 class="text-success">
+            {{ item.fullname }}
+          </h4>
+          <p><i class="bi bi-envelope h4 me-4 text-primary"></i> {{ item.email }}</p>
+          <p><i class="bi bi-telephone h4 me-4 text-success"></i> {{ item.phone }}</p>
+          <p><i class="bi bi-chat h4 me-4 text-danger"></i> {{ item.message }}</p>
+        </div>
+        <div class="card-footer bg-white d-flex justify-content-between">
+          <button class="btn btn-outline-success" (click)="editData(i)">
+           <i class="bi bi-pencil-square"></i> Edit 
+          </button>
+          <button class="btn btn-outline-danger" (click)="deleteData(i)">
+            Delete <i class="bi bi-trash3"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
